@@ -17,7 +17,6 @@ export const Counter = () => {
   return (
     <div className="w-screen h-screen flex flex-col items-center justify-center gap-5">
       <div className="flex gap-4">
-        <p>Teste deploy</p>
         {isRunning ? (
           <>
             <Button
